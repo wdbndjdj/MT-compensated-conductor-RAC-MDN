@@ -1,0 +1,213 @@
+{
+  "schema": "simpeg_2d_smooth_inversion_summary_v1",
+  "generated_utc": "2026-12-20T07:17:04Z",
+  "strict_anti_leakage": {
+    "starting_and_reference_model": "Homogeneous 30.0 Ohm*m half-space (ln(sigma) = -3.4012), 0 borehole information used during inversion",
+    "blind_truth_loaded_post_hoc_only": true
+  },
+  "npz_filename": "simpeg_2d_smooth_section.npz",
+  "npz_sha256": "173202bc9774baf2ed9d2bea3fa1351571b6247d777862bd2604563c6a9c4226",
+  "mesh_summary": {
+    "total_cells": 14448,
+    "active_earth_cells": 10304,
+    "nx": 112,
+    "nz_earth": 92,
+    "n_frequencies_inverted": 13,
+    "freq_range_hz": [
+      0.2929974,
+      230.4678
+    ]
+  },
+  "inversion_3A_joint_te_tm": {
+    "rms_initial": 24.8982,
+    "rms_final_15freq": 0.9572,
+    "rms_final_9freq": 0.8636,
+    "elapsed_seconds": 191.49,
+    "n_iterations": 3,
+    "history": [
+      {
+        "iter": 0,
+        "beta": 0.16225982439821954,
+        "phi_d": 322358.6582733069,
+        "phi_m": 0.0,
+        "rms": 24.898202679700322
+      },
+      {
+        "iter": 1,
+        "beta": 0.08112991219910977,
+        "phi_d": 32529.854751685416,
+        "phi_m": 535.249019491831,
+        "rms": 7.909324432845729
+      },
+      {
+        "iter": 2,
+        "beta": 0.040564956099554884,
+        "phi_d": 3210.1707599798633,
+        "phi_m": 1137.8675053844913,
+        "rms": 2.48463383774221
+      },
+      {
+        "iter": 3,
+        "beta": 0.020282478049777442,
+        "phi_d": 476.41512164732717,
+        "phi_m": 1587.6120958369797,
+        "rms": 0.9571744492227422
+      }
+    ],
+    "smearing_audit_well_58_32": {
+      "x_well_m": 3802.811,
+      "b_well_m": 961.36,
+      "b_elec_intact_granitoid_m": 1043.34,
+      "conductor_core_depth_m": 337.56,
+      "conductor_core_min_rho_ohmm": 4.152,
+      "max_log_gradient_depth_m": 786.96,
+      "error_max_grad_minus_b_well_m": -174.4,
+      "peak_basal_gradient_decades_per_km": 2.82,
+      "smearing_gradient_fwhm_interval_m": [
+        524.31,
+        1548.94
+      ],
+      "smearing_gradient_fwhm_width_m": 1024.63,
+      "smooth_rho_at_b_well_ohmm": 74.36,
+      "smooth_rho_at_b_elec_ohmm": 121.68,
+      "contour_inferred_basal_depths_m": {
+        "rho_20_ohmm_m": 756.0,
+        "rho_30_ohmm_m": 818.91,
+        "rho_50_ohmm_m": 898.81,
+        "rho_100_ohmm_m": 1010.66,
+        "rho_200_ohmm_m": 1131.5
+      },
+      "contour_ambiguity_spread_20_to_200_ohmm_m": 375.5
+    },
+    "smearing_audit_well_78B_32": {
+      "x_well_m": 4219.828,
+      "b_well_m": 813.96,
+      "b_elec_intact_granitoid_m": null,
+      "conductor_core_depth_m": 237.69,
+      "conductor_core_min_rho_ohmm": 2.649,
+      "max_log_gradient_depth_m": 485.36,
+      "error_max_grad_minus_b_well_m": -328.6,
+      "peak_basal_gradient_decades_per_km": 4.065,
+      "smearing_gradient_fwhm_interval_m": [
+        312.59,
+        974.7
+      ],
+      "smearing_gradient_fwhm_width_m": 662.12,
+      "smooth_rho_at_b_well_ohmm": 165.27,
+      "smooth_rho_at_b_elec_ohmm": null,
+      "contour_inferred_basal_depths_m": {
+        "rho_20_ohmm_m": 529.3,
+        "rho_30_ohmm_m": 575.24,
+        "rho_50_ohmm_m": 638.15,
+        "rho_100_ohmm_m": 734.03,
+        "rho_200_ohmm_m": 847.87
+      },
+      "contour_ambiguity_spread_20_to_200_ohmm_m": 318.57
+    }
+  },
+  "inversion_3B_tm_tephase_static_corrected": {
+    "rms_initial": 20.2002,
+    "rms_final_15freq": 0.9956,
+    "rms_tm_9freq_with_station_static": 0.8868,
+    "elapsed_seconds": 177.96,
+    "n_iterations": 4,
+    "static_shift_decades_removed_sd": 0.0765,
+    "history": [
+      {
+        "iter": 0,
+        "beta": 0.12356195202610529,
+        "phi_d": 159138.72110723163,
+        "phi_m": 0.0,
+        "rms": 20.20019808910436
+      },
+      {
+        "iter": 1,
+        "beta": 0.061780976013052644,
+        "phi_d": 19276.821116663043,
+        "phi_m": 1148.685809193044,
+        "rms": 7.030486928583408
+      },
+      {
+        "iter": 2,
+        "beta": 0.030890488006526322,
+        "phi_d": 5651.966490815626,
+        "phi_m": 1917.8976588207665,
+        "rms": 3.8068650844654472
+      },
+      {
+        "iter": 3,
+        "beta": 0.015445244003263161,
+        "phi_d": 1621.5615746977244,
+        "phi_m": 2103.5721709554227,
+        "rms": 2.0390807221717897
+      },
+      {
+        "iter": 4,
+        "beta": 0.0077226220016315805,
+        "phi_d": 386.58073049229165,
+        "phi_m": 1991.6455620646882,
+        "rms": 0.9956066704717919
+      }
+    ],
+    "smearing_audit_well_58_32": {
+      "x_well_m": 3802.811,
+      "b_well_m": 961.36,
+      "b_elec_intact_granitoid_m": 1043.34,
+      "conductor_core_depth_m": 237.69,
+      "conductor_core_min_rho_ohmm": 4.595,
+      "max_log_gradient_depth_m": 394.48,
+      "error_max_grad_minus_b_well_m": -566.88,
+      "peak_basal_gradient_decades_per_km": 3.178,
+      "smearing_gradient_fwhm_interval_m": [
+        288.62,
+        523.31
+      ],
+      "smearing_gradient_fwhm_width_m": 234.69,
+      "smooth_rho_at_b_well_ohmm": 17.52,
+      "smooth_rho_at_b_elec_ohmm": 20.13,
+      "contour_inferred_basal_depths_m": {
+        "rho_20_ohmm_m": 536.29,
+        "rho_30_ohmm_m": 1227.37,
+        "rho_50_ohmm_m": 1430.1,
+        "rho_100_ohmm_m": 1684.76,
+        "rho_200_ohmm_m": 1994.34
+      },
+      "contour_ambiguity_spread_20_to_200_ohmm_m": 1458.05
+    },
+    "smearing_audit_well_78B_32": {
+      "x_well_m": 4219.828,
+      "b_well_m": 813.96,
+      "b_elec_intact_granitoid_m": null,
+      "conductor_core_depth_m": 187.76,
+      "conductor_core_min_rho_ohmm": 4.224,
+      "max_log_gradient_depth_m": 348.54,
+      "error_max_grad_minus_b_well_m": -465.42,
+      "peak_basal_gradient_decades_per_km": 4.118,
+      "smearing_gradient_fwhm_interval_m": [
+        250.67,
+        524.31
+      ],
+      "smearing_gradient_fwhm_width_m": 273.63,
+      "smooth_rho_at_b_well_ohmm": 92.68,
+      "smooth_rho_at_b_elec_ohmm": null,
+      "contour_inferred_basal_depths_m": {
+        "rho_20_ohmm_m": 402.47,
+        "rho_30_ohmm_m": 454.4,
+        "rho_50_ohmm_m": 545.28,
+        "rho_100_ohmm_m": 868.85,
+        "rho_200_ohmm_m": 1323.24
+      },
+      "contour_ambiguity_spread_20_to_200_ohmm_m": 920.77
+    }
+  },
+  "wireline_sharpness_comparison_well_58_32": {
+    "b_well_lithologic_m": 961.36,
+    "b_elec_intact_granitoid_m": 1043.34,
+    "wireline_log10_contrast_decades": 1.587,
+    "wireline_transition_thickness_m": 81.98,
+    "wireline_gradient_decades_per_km": 19.36,
+    "smooth_joint_gradient_attenuation_factor": 6.87,
+    "smooth_tmph_gradient_attenuation_factor": 6.09,
+    "well_56_32_northern_check_b_well_m": 938.37
+  }
+}

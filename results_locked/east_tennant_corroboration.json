@@ -1,0 +1,296 @@
+{
+  "schema": "second_continent_east_tennant_borehole_corroboration_v3",
+  "profile_id": "AU_ET_Line4_NDIBK02",
+  "global_screening_rank": "Rank #2 survey / complementary second-continent benchmark behind UT-FORGE-P1 (100% CC-BY-4.0)",
+  "provenance_and_open_data": {
+    "mt_survey_ecat_id": "ga/132016",
+    "mt_survey_doi": "10.26186/5df80d8615367",
+    "mt_probabilistic_1d_companion_doi": "10.26186/144339",
+    "borehole_stratigraphy_doi": "10.11636/Record.2021.036",
+    "borehole_wireline_doi": "10.11636/Record.2022.025",
+    "peer_reviewed_benchmark_doi": "10.1080/08123985.2023.2246492",
+    "license": "CC-BY-4.0",
+    "historical_pre_drill_blind_chronology": "Geoscience Australia East Tennant broadband/AMT survey (Zonge MT086) acquired July-August 2019; MinEx CRC National Drilling Initiative borehole NDIBK02 drilled October 2020 (14 months post-survey)."
+  },
+  "anti_leakage_and_chronology_audit": {
+    "utc_pair_locked_blind": "2026-12-20T14:56:36.904289Z",
+    "utc_borehole_corroborated": "2026-12-20T15:03:05.150052Z",
+    "strict_chronological_order_verified": true,
+    "blind_pair_lock_json": "BLIND_EAST_TENNANT_PAIR_LOCK.json",
+    "blind_pair_lock_sha256": "2527567d5f864f5c0888cafe50ee252c2262891d93849fe57514e5a9333a1789",
+    "forward_npz_filename": "east_tennant_q_conserved_2d.npz",
+    "forward_npz_sha256": "41e6dc0b84fd9bcd62234548ce7bf6dc62f6f8e1defbe0ffe7bcd77c06cada97",
+    "ast_script_audit": {
+      "et_forward_operator.py": {
+        "sha256": "103d2b888813ffbba4d946067f263b2175304b1f9abcfea1098bbc5f1f487ec1",
+        "ast_node_count": 4364,
+        "banned_borehole_token_hits": 0
+      },
+      "step1_lock_blind_east_tennant_pair.py": {
+        "sha256": "f5f788bcbd47a0a1c466869ae6a16a8d5f1fd16974a36605f49516efb061ae7e",
+        "ast_node_count": 10865,
+        "banned_borehole_token_hits": 0
+      }
+    }
+  },
+  "phase_tensor_2d_quality_scorecard": {
+    "target_sensing_band_hz": [
+      1.0,
+      250.0
+    ],
+    "n_station_freq_tensors": 640,
+    "median_abs_beta_deg": 0.957,
+    "p90_abs_beta_deg": 4.683,
+    "pct_abs_beta_le_3deg": 80.31,
+    "pct_abs_beta_le_5deg": 91.41,
+    "best_fit_2d_strike_deg_E_of_N": 68.17,
+    "strike_circ_sd_deg": 19.26,
+    "rotated_diag_to_offdiag_median": 0.1285,
+    "unmasked_original_edi_median_abs_beta_deg": 1.011,
+    "unmasked_original_edi_pct_abs_beta_le_3deg": 79.84,
+    "core10_operator_9x10_median_abs_beta_deg": 0.699,
+    "core10_operator_9x10_pct_abs_beta_le_3deg": 91.11
+  },
+  "borehole_ground_truth_and_locked_pair_evaluation": {
+    "borehole_id": "NDIBK02",
+    "nearest_mt_station": "ET059",
+    "d_collar_to_ET059_m": 76.02,
+    "d_target_tvd_to_ET059_m": 96.58,
+    "d_collar_to_2d_line_m": 641.08,
+    "b_well_tvd_bgl_m": 161.48,
+    "b_well_md_m": 165.22,
+    "b_well_las_tvdo_m": 161.3,
+    "b_well_uncertainty_m": 0.5,
+    "stratigraphic_contact": "Base of conductive Early Cambrian Helen Springs Volcanics clay/saprolite & Georgina Basin cover unconformably overlying fresh Paleoproterozoic Alroy Formation crystalline basement.",
+    "basal_saprolite_ild_median_ohmm": 11.73,
+    "full_cover_ild_harmonic_ohmm": 27.54,
+    "basement_rlld_median_ohmm": 6651.23,
+    "wireline_resistivity_contrast_ratio": 567.0,
+    "locked_b_A_m": 174.525,
+    "locked_b_B_plus28pct_m": 223.392,
+    "deepening_pct": 28.0,
+    "b_A_minus_b_well_m": 13.045,
+    "b_A_rel_error_pct": 8.08,
+    "b_B_minus_b_well_m": 61.912,
+    "b_B_rel_error_pct": 38.34,
+    "abs_error_reduction_A_vs_B_m": 48.867,
+    "companion_determinant_b_A_m": 173.83,
+    "companion_determinant_b_A_minus_b_well_m": 12.35,
+    "companion_determinant_b_B_m": 222.502
+  },
+  "real_data_q_conserved_llr_summary": {
+    "max_relative_Q_conservation_error": 5.033913326316247e-16,
+    "Q_conserved_S_m": 50264.509771,
+    "r1_backus_19608_cells": {
+      "Lambda_A_vs_F_full10_5pct_nats": 74.375925,
+      "Lambda_A_vs_V_full10_5pct_nats": 358.860588,
+      "Lambda_A_vs_F_central4_5pct_nats": 48.403241,
+      "Lambda_A_vs_V_central4_5pct_nats": 134.54511
+    },
+    "r2_backus_63648_cells": {
+      "Lambda_A_vs_F_full10_5pct_nats": 50.503683,
+      "Lambda_A_vs_T_full10_5pct_nats": 38.849687,
+      "Lambda_A_vs_W_full10_5pct_nats": 358.919957,
+      "Lambda_A_vs_V_full10_5pct_nats": 348.099059,
+      "Lambda_A_vs_F_central4_5pct_nats": 37.277515,
+      "Lambda_A_vs_V_central4_5pct_nats": 130.149436,
+      "Lambda_A_vs_F_full10_dof_cal_nats": 2.780427,
+      "P_A_vs_F_full10_dof_cal": 0.94160895,
+      "Lambda_A_vs_V_full10_dof_cal_nats": 19.16423,
+      "P_A_vs_V_full10_dof_cal": 1.0,
+      "Lambda_A_vs_F_central4_dof_cal_nats": 2.681349,
+      "P_A_vs_F_central4_dof_cal": 0.93591708,
+      "Lambda_A_vs_V_central4_dof_cal_nats": 9.36157,
+      "P_A_vs_V_central4_dof_cal": 0.99991404
+    },
+    "r4_fine_reference_227328_cells": {
+      "Lambda_A_vs_F_full10_5pct_nats": 40.262881,
+      "Lambda_A_vs_T_full10_5pct_nats": 29.923281,
+      "Lambda_A_vs_W_full10_5pct_nats": 353.150111,
+      "Lambda_A_vs_V_full10_5pct_nats": 343.627492,
+      "Lambda_A_vs_F_full10_dof_cal_nats": 2.216631,
+      "P_A_vs_F_full10_dof_cal": 0.90173306,
+      "Lambda_A_vs_V_full10_dof_cal_nats": 18.918052,
+      "P_A_vs_V_full10_dof_cal": 0.99999999
+    },
+    "three_grid_directional_backus_cohort_audit": {
+      "n_groups": 6,
+      "backus_r1_fixed_llr_bias_reduction_vs_r1_harm_pct": 57.34,
+      "backus_r1_fixed_llr_bias_reduction_vs_r1_arith_pct": 1.81,
+      "backus_r2_vs_r1_fixed_llr_bias_reduction_pct": 69.98,
+      "backus_r1_tm_rmse_reduction_vs_r1_arith_pct": -2.77,
+      "backus_r1_variable_llr_bias_reduction_vs_r1_arith_pct": -108.63,
+      "asymptotic_flat_sheet_interpretation": "In a wide quasi-1-D horizontal sheet (w/h ~ 185, dip < 0.3 deg, J_z -> 0 over interior stations), 2-D Directional Backus sigma_xx asymptotically equals Voigt sigma_arith along horizontal interfaces (Fixed LLR bias 33.35 vs 33.96 nats at r=1, contracting by 69.98% to 10.01 nats at r=2), while eliminating 57.34% of naive isotropic harmonic bias (78.18 nats). By contrast, on strongly 2-D UT-FORGE-P1 (dx/b = 0.65-1.15), vertical wall and ramp J_z currents yield a 75.13% Backus LLR bias reduction over r=1 arithmetic.",
+      "schemes": {
+        "r1_arith": {
+          "tm_rms_discretization_err_vs_r4_ohm": 0.013489860203143628,
+          "te_rms_discretization_err_vs_r4_ohm": 0.0013535445421233127,
+          "mean_abs_real_llr_bias_Fixed_vs_r4": 33.9636015,
+          "mean_abs_real_llr_bias_Variable_vs_r4": 76.01225383333335,
+          "mean_real_llr_A_minus_B_Fixed": 64.25440683333333,
+          "mean_real_llr_A_minus_B_Variable": 1178.5676103333333
+        },
+        "r1_harm": {
+          "tm_rms_discretization_err_vs_r4_ohm": 0.017787797598671835,
+          "te_rms_discretization_err_vs_r4_ohm": 0.007561259164037283,
+          "mean_abs_real_llr_bias_Fixed_vs_r4": 78.177358,
+          "mean_abs_real_llr_bias_Variable_vs_r4": 175.45018016666668,
+          "mean_real_llr_A_minus_B_Fixed": 98.896839,
+          "mean_real_llr_A_minus_B_Variable": 1286.717874
+        },
+        "r1_backus": {
+          "tm_rms_discretization_err_vs_r4_ohm": 0.013863564186836697,
+          "te_rms_discretization_err_vs_r4_ohm": 0.0013535445421233127,
+          "mean_abs_real_llr_bias_Fixed_vs_r4": 33.35018466666667,
+          "mean_abs_real_llr_bias_Variable_vs_r4": 158.5871541666667,
+          "mean_real_llr_A_minus_B_Fixed": 63.64099000000001,
+          "mean_real_llr_A_minus_B_Variable": 1269.854848
+        },
+        "r2_arith": {
+          "tm_rms_discretization_err_vs_r4_ohm": 0.004335477633560989,
+          "te_rms_discretization_err_vs_r4_ohm": 0.00040137563248159004,
+          "mean_abs_real_llr_bias_Fixed_vs_r4": 10.396032999999997,
+          "mean_abs_real_llr_bias_Variable_vs_r4": 30.81509733333334,
+          "mean_real_llr_A_minus_B_Fixed": 40.686838333333334,
+          "mean_real_llr_A_minus_B_Variable": 1128.7407745
+        },
+        "r2_backus": {
+          "tm_rms_discretization_err_vs_r4_ohm": 0.0052515733666018355,
+          "te_rms_discretization_err_vs_r4_ohm": 0.00040137563248159004,
+          "mean_abs_real_llr_bias_Fixed_vs_r4": 10.011180499999998,
+          "mean_abs_real_llr_bias_Variable_vs_r4": 73.03527933333335,
+          "mean_real_llr_A_minus_B_Fixed": 40.30198583333333,
+          "mean_real_llr_A_minus_B_Variable": 1184.3029731666666
+        },
+        "r4_arith": {
+          "tm_rms_discretization_err_vs_r4_ohm": 0.0,
+          "te_rms_discretization_err_vs_r4_ohm": 0.0,
+          "mean_abs_real_llr_bias_Fixed_vs_r4": 0.0,
+          "mean_abs_real_llr_bias_Variable_vs_r4": 0.0,
+          "mean_real_llr_A_minus_B_Fixed": 30.29080533333334,
+          "mean_real_llr_A_minus_B_Variable": 1111.2676938333332
+        }
+      }
+    }
+  },
+  "cratonic_cover_dip_verification": {
+    "max_inter_borehole_dip_deg": 0.1011,
+    "planar_4well_least_squares_dip_deg": 0.2867,
+    "apparent_mt_niblett_bostick_dip_deg": 0.258,
+    "strictly_lt_2deg_cratonic_criterion": true,
+    "four_borehole_ties": [
+      {
+        "borehole": "NDIBK03",
+        "utm53s_e_m": 599262.0,
+        "utm53s_n_m": 7837276.0,
+        "b_well_tvd_m": 173.88
+      },
+      {
+        "borehole": "NDIBK02",
+        "utm53s_e_m": 606036.0,
+        "utm53s_n_m": 7839142.0,
+        "b_well_tvd_m": 161.48
+      },
+      {
+        "borehole": "NDIBK01",
+        "utm53s_e_m": 618060.0,
+        "utm53s_n_m": 7835505.0,
+        "b_well_tvd_m": 142.02
+      },
+      {
+        "borehole": "NDIBK04",
+        "utm53s_e_m": 635380.0,
+        "utm53s_n_m": 7839553.01,
+        "b_well_tvd_m": 161.92
+      }
+    ],
+    "pairwise_inter_borehole_dips": [
+      {
+        "well_pair": "NDIBK03_to_NDIBK02",
+        "horizontal_separation_km": 7.026,
+        "b_well_1_m": 173.88,
+        "b_well_2_m": 161.48,
+        "delta_b_m": -12.4,
+        "inter_well_dip_deg": 0.1011
+      },
+      {
+        "well_pair": "NDIBK03_to_NDIBK01",
+        "horizontal_separation_km": 18.881,
+        "b_well_1_m": 173.88,
+        "b_well_2_m": 142.02,
+        "delta_b_m": -31.86,
+        "inter_well_dip_deg": 0.0967
+      },
+      {
+        "well_pair": "NDIBK03_to_NDIBK04",
+        "horizontal_separation_km": 36.19,
+        "b_well_1_m": 173.88,
+        "b_well_2_m": 161.92,
+        "delta_b_m": -11.96,
+        "inter_well_dip_deg": 0.0189
+      },
+      {
+        "well_pair": "NDIBK02_to_NDIBK01",
+        "horizontal_separation_km": 12.562,
+        "b_well_1_m": 161.48,
+        "b_well_2_m": 142.02,
+        "delta_b_m": -19.46,
+        "inter_well_dip_deg": 0.0888
+      },
+      {
+        "well_pair": "NDIBK02_to_NDIBK04",
+        "horizontal_separation_km": 29.347,
+        "b_well_1_m": 161.48,
+        "b_well_2_m": 161.92,
+        "delta_b_m": 0.44,
+        "inter_well_dip_deg": 0.0009
+      },
+      {
+        "well_pair": "NDIBK01_to_NDIBK04",
+        "horizontal_separation_km": 17.787,
+        "b_well_1_m": 142.02,
+        "b_well_2_m": 161.92,
+        "delta_b_m": 19.9,
+        "inter_well_dip_deg": 0.0641
+      }
+    ]
+  },
+  "two_continent_structural_contrast_AU_ET_vs_UT_FORGE": {
+    "AU_ET_Line4_NDIBK02": {
+      "continent_and_tectonic_setting": "Australia (North Australian Craton: quasi-horizontal Georgina Basin / Helen Springs cover over Paleoproterozoic basement)",
+      "borehole_ground_truth": "NDIBK02: b_well = 161.48 m TVD BGL (76.02 m from ET059; 4-well corridor NDIBK01-04: 142.02-173.88 m TVD)",
+      "true_basement_dip_deg": 0.101,
+      "apparent_mt_cover_dip_deg": 0.258,
+      "median_station_spacing_m": 2882.0,
+      "station_to_depth_ratio_dx_over_b": 17.85,
+      "em_coupling_regime": "Quasi-1-D / flat-sheet cratonic limit (dx/b = 17.85 >> 1, dip < 0.3 deg < 2 deg)",
+      "target_band_median_abs_beta_deg": 0.957,
+      "target_band_pct_abs_beta_le_3deg": 80.31,
+      "flat_model_basal_behavior": "Zero dipping-ramp shallow bias: pre-locked flat-cover Niblett-Bostick inflection b_A = 174.53 m tracks NDIBK02 (161.48 m) within +13.05 m (+8.08%), while +28% deeper Q-conserved b_B = 223.39 m (+61.91 m) is decisively rejected.",
+      "Lambda_A_vs_F_5pct_nats_r2_backus": 50.503683,
+      "Lambda_A_vs_V_5pct_nats_r2_backus": 348.099059,
+      "Lambda_A_vs_F_dof_cal_nats_r2_backus": 2.780427,
+      "Lambda_A_vs_V_dof_cal_nats_r2_backus": 19.16423
+    },
+    "UT_FORGE_P1": {
+      "continent_and_tectonic_setting": "North America (Eastern Great Basin / Basin-and-Range: Milford Valley extensional half-graben geothermal ramp)",
+      "borehole_ground_truth": "Well 58-32: b_well = 961.36 m TVD BGL (19.09 m off-line); updip Well 78B-32: b_well = 813.96 m TVD BGL (417.0 m ESE)",
+      "true_basement_dip_deg": 19.49,
+      "median_station_spacing_m": 1106.3,
+      "wellfield_station_to_depth_ratio_dx_over_b": 0.65,
+      "median_station_to_depth_ratio_dx_over_b": 1.15,
+      "em_coupling_regime": "Strongly coupled 2-D dipping ramp (dx/b = 0.65-1.15, ramp dip = 19.5 deg)",
+      "target_band_median_abs_beta_deg": 0.329,
+      "target_band_pct_abs_beta_le_3deg": 86.3,
+      "flat_model_basal_behavior": "Structural flat-prism shallow compromise: 5-D flat-base posterior 95% CI [442.6, 835.4] m (median 504.1 m) captures updip Well 78B-32 (813.96 m) and eastern horst thinning but under-predicts downdip Well 58-32 (961.36 m), motivating the 6-D dipping-base extension.",
+      "data_anchored_b_A_m": 1119.986,
+      "data_anchored_b_B_plus28pct_m": 1433.582,
+      "Lambda_A_vs_F_5pct_nats_r4": 1527.81,
+      "Lambda_A_vs_V_5pct_nats_r4": 26820.05,
+      "Lambda_A_vs_F_ramp6_dof_cal_nats_r4": 49.404,
+      "Lambda_A_vs_V_ramp6_dof_cal_nats_r4": 918.6711,
+      "backus_r1_fixed_llr_bias_reduction_pct": 75.13
+    },
+    "key_diagnostic_synthesis": "Comparing AU-ET-NDIBK02 (< 0.3 deg cratonic cover dip, dx/b = 17.85) against UT-FORGE-P1 (19.5 deg granitoid ramp, dx/b = 0.65-1.15) isolates geometric model misspecification from intrinsic diffusive Q-equivalence: (1) on both continents, real broadband/AMT impedances decisively reject +28% deeper Q-conserved bases (Lambda_{A:F} > 0 and Lambda_{A:V} > 0 across all mesh levels and error models), and 2-D directional Backus averaging suppresses coarse-mesh TM interface discretization bias; (2) when the basement unconformity is genuinely quasi-horizontal (AU-ET-NDIBK02, inter-well dip <= 0.10 deg < 2 deg), a flat-horizon estimate exhibits zero shallow bias (+13.05 m / +8.08% at NDIBK02), confirming that the shallow shift observed under the 5-D flat-prism prior at UT-FORGE-P1 arises specifically from averaging a 19.5 deg dipping ramp rather than from failure of diffusive basal depth resolution."
+  }
+}

@@ -1,0 +1,150 @@
+cff-version: 1.2.0
+message: Please cite this software archive if you use the forward solvers, RAC-MDN models, or verification ledgers. Cite the original public field datasets separately when using their observations.
+type: software
+title: "MT-compensated-conductor-RAC-MDN: 2-D Backus homogenization, spectral-curvature mixture density networks, and blind borehole validation for compensated conductor depths in magnetotelluric inversion"
+version: 1.0.0
+date-released: "2026-12-21"
+license: MIT
+repository-code: "https://github.com/wdbndjdj/MT-compensated-conductor-RAC-MDN"
+url: "https://github.com/wdbndjdj/MT-compensated-conductor-RAC-MDN"
+authors:
+  - family-names: Wu
+    given-names: Hanlin
+    affiliation: "College of Geo-Exploration Science and Technology, Jilin University"
+    email: "wuhl2325@mails.jlu.edu.cn"
+abstract: >-
+  Open-science Python implementation, 5-D/6-D/7-D/8-D spectral-curvature mixture
+  density networks (RAC-MDN), SHA-256 pre-unseal blind posterior locks (including
+  Plan B1, B2, and B3 two-domain listric ramps), and offline reproduction verifier
+  accompanying the study on distinguishing Q-conserved compensated conductor basal
+  depths in 2-D magnetotelluric (MT) inversion under sub-cell Backus mesh
+  discretization, unknown frequency-correlated observation noise, and dipping or
+  listric basement structures across synthetic benchmarks and blind borehole
+  surveys (Utah FORGE and Geoscience Australia East Tennant).
+keywords:
+  - magnetotellurics
+  - probabilistic inversion
+  - mixture density network
+  - electrical conductance equivalence
+  - Backus homogenization
+  - correlated observation noise
+  - conformal prediction
+  - Utah FORGE
+  - East Tennant
+  - reproducible research
+references:
+  - type: data
+    authors:
+      - family-names: Wannamaker
+        given-names: Philip E.
+      - family-names: Marris
+        given-names: Virginie
+    title: "Utah FORGE: Southwestern Utah Magnetotelluric (MT) Data"
+    year: 2024
+    publisher:
+      name: US DOE Geothermal Data Repository
+    doi: 10.15121/2283064
+    license: CC-BY-4.0
+  - type: data
+    authors:
+      - family-names: Nash
+        given-names: Gregory
+      - family-names: Moore
+        given-names: Joseph N.
+    title: "Utah FORGE: Logs and Data from Deep Well 58-32 (MU-ESW1)"
+    year: 2018
+    publisher:
+      name: US DOE Geothermal Data Repository
+    doi: 10.15121/1452735
+    license: CC-BY-4.0
+  - type: data
+    authors:
+      - family-names: McLennan
+        given-names: John
+    title: "Utah FORGE Well 78B-32 Daily Drilling Reports and Logs"
+    year: 2021
+    publisher:
+      name: US DOE Geothermal Data Repository
+    doi: 10.15121/1814488
+    license: CC-BY-4.0
+  - type: data
+    authors:
+      - family-names: Bristol
+        given-names: Jacob
+      - family-names: Caldwell
+        given-names: Shayne
+      - family-names: Welch
+        given-names: Valerie
+      - family-names: Stroud
+        given-names: Paul
+      - family-names: Williams-Mieding
+        given-names: Brigette
+      - family-names: Broderick
+        given-names: Patrick
+    title: "Utah FORGE: Well 56-32 Drilling Data and Logs"
+    year: 2021
+    publisher:
+      name: US DOE Geothermal Data Repository
+    doi: 10.15121/1777170
+    license: CC-BY-4.0
+  - type: article
+    authors:
+      - family-names: Jiang
+        given-names: Wenping
+      - family-names: Roach
+        given-names: Ian C.
+      - family-names: Doublier
+        given-names: Michael P.
+      - family-names: Duan
+        given-names: Jingming
+      - family-names: Schofield
+        given-names: Anthony
+      - family-names: Clark
+        given-names: Andrew
+      - family-names: Brodie
+        given-names: Ross C.
+    title: "Application of audio-frequency magnetotelluric data to cover characterisation - validation against borehole petrophysics in the East Tennant region, Northern Australia"
+    journal: Exploration Geophysics
+    volume: 55
+    issue: 5
+    start: 466
+    end: 485
+    year: 2024
+    doi: 10.1080/08123985.2023.2246492
+  - type: data
+    authors:
+      - name: Geoscience Australia
+    title: "Exploring for the Future - East Tennant Magnetotelluric Survey (MT086)"
+    year: 2020
+    publisher:
+      name: Geoscience Australia eCat (Record 132016)
+    doi: 10.26186/5df80d8615367
+    license: CC-BY-4.0
+  - type: data
+    authors:
+      - family-names: Schultz
+        given-names: Adam
+      - family-names: Tu
+        given-names: Xiaodong
+      - family-names: Bowles-Martinez
+        given-names: Esteban
+      - family-names: Bonneville
+        given-names: Alain
+    title: "DEEPEN: Newberry Volcano MT and Gravity Data - 2022 and 2023 Acquisition and Processing"
+    year: 2023
+    publisher:
+      name: US DOE Geothermal Data Repository
+    doi: 10.15121/2281888
+    license: CC-BY-4.0
+  - type: data
+    authors:
+      - family-names: Peacock
+        given-names: Jared
+      - family-names: Gasperikova
+        given-names: Erika
+    title: "Magnetotelluric Data from Mountain Home, ID"
+    year: 2020
+    publisher:
+      name: US DOE Geothermal Data Repository
+    doi: 10.15121/1666377
+    license: CC-BY-4.0

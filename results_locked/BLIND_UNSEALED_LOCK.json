@@ -1,0 +1,11 @@
+{
+  "unsealed_utc": "2026-12-20T12:02:49Z",
+  "completed_device_switch_utc": "2026-12-20T12:37:45Z",
+  "freeze_manifest_path": "14_calibration_and_stats/FREEZE_REGISTRATION.json",
+  "freeze_manifest_file_sha256": "d6dc69fe647330930a8e893bb231eb147187c0c976185f890afb3f4807f30501",
+  "freeze_manifest_canonical_sha256": "fc6aa3911ce7ce11e5407a340c3aadd9371f368992b926203cbc56a3d85d12ae",
+  "evaluations_executed": 1,
+  "device": "AMD Radeon RX 9070 (cuda:0)",
+  "pid": 29748,
+  "note": "SINGLE-SHOT UNSEAL LOCK. DO NOT DELETE OR RE-RUN."
+}
